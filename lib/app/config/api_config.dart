@@ -6,4 +6,5 @@ class ApiConfig {
   static const String registerPath = '/api/Auth/register';
   static const String usersPath = '/api/Users';
   static const String locationPath = '/api/Location';
+  static const String scheduleEventsPath = '/api/ScheduleEvents';
 }

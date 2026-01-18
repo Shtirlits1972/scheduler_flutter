@@ -4,6 +4,7 @@ import '../ui/pages/location_add_edit.dart';
 import '../ui/pages/location_form.dart';
 import '../ui/pages/login_form.dart';
 import '../ui/pages/register_form.dart';
+import '../ui/pages/scheduler_add_edit.dart';
 import '../ui/pages/scheduler_form.dart';
 import '../ui/pages/users_add_edit.dart';
 import '../ui/pages/users_form.dart';
@@ -23,6 +24,11 @@ class AppPages {
     GetPage(
       name: AppRoutes.scheduler,
       page: () => const SchedulerForm(),
+      middlewares: [AuthMiddleware()],
+    ),
+    GetPage(
+      name: AppRoutes.schedulerAddEdit,
+      page: () => const SchedulerAddEditForm(),
       middlewares: [AuthMiddleware()],
     ),
     GetPage(

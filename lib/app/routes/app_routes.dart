@@ -6,4 +6,5 @@ abstract class AppRoutes {
   static const String location = '/location';
   static const String usersAddEdit = '/users-add-edit';
   static const String locationAddEdit = '/location-add-edit';
+  static const String schedulerAddEdit = '/scheduler-add-edit';
 }
